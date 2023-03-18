@@ -21,5 +21,5 @@ Spanish
 (https://br.pinterest.com/pin/1096837684226268805/)
 
 
-
+Location in Paste Html is Css, subpaste name Login, Forgot Password, Registration-1.
 
